@@ -24,7 +24,7 @@ export * from 'https://esm.sh/zod@4.2.1';
 
 // ===== Data Processing =====
 // CSV parser and writer
-export * from 'https://esm.sh/papaparse@5.5.3';
+export * from 'https://esm.sh/papaparse@5.7.1';
 
 // ===== String/ID Generation =====
 // Secure, URL-friendly unique ID generator
