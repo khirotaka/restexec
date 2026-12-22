@@ -16,7 +16,7 @@ export * from 'https://esm.sh/es-toolkit@1.43.0';
 
 // ===== Date/Time Libraries =====
 // Comprehensive date manipulation library
-export * from 'https://esm.sh/date-fns@4.1.0';
+export * from 'https://esm.sh/date-fns@4.4.0';
 
 // ===== Validation Libraries =====
 // TypeScript-first schema validation
